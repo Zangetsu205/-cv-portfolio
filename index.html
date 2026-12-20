@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio Najib Ardiansah - Web Developer">
+<title>Najib Ardiansah | Web Developer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="loader" id="loader" aria-label="Opening portfolio">
+    <div class="loader-stars" id="loaderStars"></div>
+
+    <div class="loader-lightning">
+        <svg viewBox="0 0 180 560" aria-hidden="true">
+
+            <!-- Jalur utama: menyambung dari atas sampai bawah -->
+            <path class="lightning-glow"
+                d="M91 -10
+                   L82 35 L105 68 L77 105
+                   L112 142 L72 183 L98 218
+                   L55 263 L91 300 L49 346
+                   L81 382 L43 428 L75 466
+                   L53 510 L61 570"/>
+
+            <path class="lightning-core"
+                d="M91 -10
+                   L82 35 L105 68 L77 105
+                   L112 142 L72 183 L98 218
+                   L55 263 L91 300 L49 346
+                   L81 382 L43 428 L75 466
+                   L53 510 L61 570"/>
+
+            <!-- Cabang bagian atas -->
+            <path class="lightning-branch" d="M105 68 L132 82 L151 65 L169 43"/>
+            <path class="lightning-branch" d="M77 105 L51 119 L35 145 L12 157"/>
+            <path class="lightning-branch" d="M112 142 L139 155 L157 180 L176 190"/>
+
+            <!-- Cabang bagian tengah: menyebar ke berbagai arah -->
+            <path class="lightning-branch" d="M72 183 L43 195 L24 220 L3 230"/>
+            <path class="lightning-branch" d="M98 218 L127 202 L147 213 L172 198"/>
+            <path class="lightning-branch" d="M55 263 L29 250 L12 270 L0 292"/>
+            <path class="lightning-branch" d="M91 300 L119 282 L143 291 L169 276"/>
+            <path class="lightning-branch" d="M49 346 L22 359 L8 383 L0 405"/>
+
+            <!-- Cabang bagian bawah -->
+            <path class="lightning-branch" d="M81 382 L111 367 L135 380 L159 365"/>
+            <path class="lightning-branch" d="M43 428 L18 443 L7 466 L0 484"/>
+            <path class="lightning-branch" d="M75 466 L105 450 L130 464 L155 450"/>
+            <path class="lightning-branch" d="M53 510 L29 526 L12 546"/>
+
+            <!-- Cabang tambahan agar sambaran terlihat lebih bercabang -->
+            <path class="lightning-branch" d="M132 82 L145 105 L166 115"/>
+            <path class="lightning-branch" d="M43 195 L33 174 L14 166"/>
+            <path class="lightning-branch" d="M127 202 L139 179 L160 169"/>
+            <path class="lightning-branch" d="M119 282 L130 308 L153 322"/>
+            <path class="lightning-branch" d="M22 359 L12 338 L0 329"/>
+            <path class="lightning-branch" d="M111 367 L126 345 L149 337"/>
+            <path class="lightning-branch" d="M105 450 L117 428 L140 418"/>
+
+        </svg>
+    </div>
+
+    <div class="loader-content">
+        <p class="loader-welcome">WELCOME TO MY</p>
+        <h1 class="loader-title">PORTFOLIO WEBSITE</h1>
+
+        <div class="loader-status">
+            <span>LOADING</span>
+            <span id="loaderPercent">0%</span>
+        </div>
+
+        <div class="loader-progress">
+            <span id="loaderProgressBar"></span>
+        </div>
+
+        <p class="loader-signature">NA. <span>CREATIVE DEVELOPER</span></p>
+    </div>
+</div>
+<div id="particles"></div>
+
+<header>
+    <a class="logo" href="#home">NA<span>.</span></a>
+    <button id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content reveal">
+        <div class="status"><i></i> Welcome to my portfolio</div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Najib<br><span class="gradient">Ardiansah.</span></h1>
+        <h2>I'm a <span id="typing"></span><b class="caret">|</b></h2>
+        <p class="description">
+            Saya membangun website modern, responsif, dan interaktif.
+            Saya senang mengubah ide menjadi pengalaman digital yang
+            bermanfaat dan mudah digunakan.
+        </p>
+        <div class="actions">
+            <a class="btn primary" href="#projects">Explore My Work ↗</a>
+            <a class="btn outline" href="#contact">Contact Me</a>
+        </div>
+        <div class="mini-info">WEB DEVELOPER <span>✦</span> CREATIVE THINKER</div>
+    </div>
+
+    <div class="hero-art reveal">
+        <div class="orbit"></div>
+        <div class="profile-card">
+            <div class="card-top"><span>PORTFOLIO / 2026</span><i></i></div>
+            <div class="photo-wrap">
+                <img src="assets/profile.webp" alt="Foto Najib Ardiansah"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+                <div class="photo-fallback">NA<span>.</span></div>
+            </div>
+            <div class="card-bottom">
+                <h3>Najib Ardiansah</h3>
+                <p>Web Developer</p>
+            </div>
+        </div>
+        <div class="float-tag tag1">{"</>"} Coding</div>
+        <div class="float-tag tag2">✦ Creative</div>
+        <div class="float-tag tag3">Digital Ideas</div>
+    </div>
+    <a href="#about" class="scroll">↓ &nbsp; SCROLL TO EXPLORE</a>
+</section>
+
+<section class="section" id="about">
+    <div class="heading reveal">
+        <p class="eyebrow">01 / GET TO KNOW ME</p>
+        <h2>About <span class="gradient">Me.</span></h2>
+    </div>
+
+    <div class="about-grid">
+        <article class="about-box reveal">
+            <div class="about-symbol">
+                <span>✳</span>
+            </div>
+
+            <p class="about-label">WHO I AM</p>
+
+            <h3>Turning Ideas Into <span>Digital Experiences.</span></h3>
+
+            <p class="about-description">
+                Saya adalah Web Developer yang memiliki ketertarikan
+                dalam pengembangan website dan sistem digital. Saya
+                berfokus pada pembuatan website yang modern, responsif,
+                dan mudah digunakan.
+            </p>
+
+            <p class="about-description">
+                Saya memiliki pengalaman mengembangkan website katalog
+                makanan serta sistem pemesanan restoran untuk membantu
+                mengubah proses manual menjadi sistem digital yang
+                lebih efektif dan efisien.
+            </p>
+        </article>
+
+        <div class="details reveal">
+            <div class="detail-card">
+                <span class="detail-icon">01</span>
+                <small>NAME</small>
+                <strong>Najib Ardiansah</strong>
+            </div>
+
+            <div class="detail-card">
+                <span class="detail-icon">02</span>
+                <small>PROFESSION</small>
+                <strong>Web Developer</strong>
+            </div>
+
+            <div class="detail-card">
+                <span class="detail-icon">03</span>
+                <small>LOCATION</small>
+                <strong>Indonesia</strong>
+            </div>
+
+            <div class="detail-card email-card">
+                <span class="detail-icon">@</span>
+                <small>EMAIL</small>
+                <a href="mailto:ardiansahnajib@gmail.com">
+                    ardiansahnajib@gmail.com
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="skills">
+    <div class="heading reveal">
+        <p class="eyebrow">02 / WHAT I WORK WITH</p>
+        <h2>My <span class="gradient">Skills.</span></h2>
+        <p class="sub">Teknologi yang saya gunakan dalam pengembangan website.</p>
+    </div>
+
+    <div class="technology-logos">
+        <div class="technology-logo reveal">
+            <i class="devicon-html5-plain colored"></i>
+        </div>
+        <div class="technology-logo reveal">
+            <i class="devicon-css3-plain colored"></i>
+        </div>
+        <div class="technology-logo reveal">
+            <i class="devicon-javascript-plain colored"></i>
+        </div>
+        <div class="technology-logo reveal">
+            <i class="devicon-php-plain colored"></i>
+        </div>
+        <div class="technology-logo reveal">
+            <i class="devicon-mysql-plain colored"></i>
+        </div>
+        <div class="technology-logo reveal">
+            <svg viewBox="0 0 64 64" aria-label="Responsive UI">
+                <rect x="5" y="9" width="43" height="32" rx="4"/>
+                <path d="M18 51h17M26 41v10"/>
+                <rect x="43" y="25" width="16" height="29" rx="3"/>
+                <path d="M49 49h4"/>
+            </svg>
+        </div>
+        <div class="technology-logo reveal">
+            <i class="devicon-git-plain colored"></i>
+        </div>
+        <div class="technology-logo reveal">
+            <i class="devicon-github-original"></i>
+        </div>
+    </div>
+
+    <div class="skills-description reveal">
+        <div class="skills-description-heading">
+            <p class="eyebrow">TECHNOLOGY OVERVIEW</p>
+            <h3>What I <span class="gradient">Use.</span></h3>
+        </div>
+
+        <div class="skills-description-grid">
+            <div class="skill-detail">
+                <h4>HTML5</h4>
+                <p>Web Structure</p>
+            </div>
+            <div class="skill-detail">
+                <h4>CSS3</h4>
+                <p>Web Styling</p>
+            </div>
+            <div class="skill-detail">
+                <h4>JavaScript</h4>
+                <p>Interactive Web</p>
+            </div>
+            <div class="skill-detail">
+                <h4>PHP</h4>
+                <p>Backend Development</p>
+            </div>
+            <div class="skill-detail">
+                <h4>MySQL</h4>
+                <p>Database Management</p>
+            </div>
+            <div class="skill-detail">
+                <h4>Responsive UI</h4>
+                <p>Responsive Web Design</p>
+            </div>
+            <div class="skill-detail">
+                <h4>Git</h4>
+                <p>Version Control</p>
+            </div>
+            <div class="skill-detail">
+                <h4>GitHub</h4>
+                <p>Code Hosting & Collaboration</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="projects">
+    <div class="heading reveal">
+        <p class="eyebrow">03 / SELECTED WORKS</p>
+        <h2>Featured <span class="gradient">Projects.</span></h2>
+        <p class="sub">Project website yang telah saya kembangkan.</p>
+    </div>
+    <div class="projects">
+        <article class="project reveal">
+            <div class="project-preview">
+                <img src="assets/restobook-preview.png"
+                     alt="Tampilan beranda RestoBook"
+                     loading="lazy">
+            </div>
+            <div class="project-body">
+                <h3>RestoBook</h3>
+                <p>Website reservasi restoran dengan sistem pemesanan,
+                pengelolaan menu, reservasi, dan pembayaran.</p>
+                <div class="tags"><i>PHP</i><i>MySQL</i><i>CSS</i></div>
+            </div>
+        </article>
+        <article class="project reveal">
+            <div class="project-preview">
+                <img src="assets/dapoer-preview.png"
+                     alt="Tampilan beranda Dapoer Warisan Ibu"
+                     loading="lazy">
+            </div>
+            <div class="project-body">
+                <h3>Dapoer Warisan Ibu By Ermi N</h3>
+                <p>Website katalog makanan dengan identitas visual modern,
+                elegan, dan tampilan responsif.</p>
+                <div class="tags"><i>HTML</i><i>CSS</i><i>JavaScript</i></div>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="section" id="experience">
+    <div class="heading reveal">
+        <p class="eyebrow">04 / MY EXPERIENCE</p>
+        <h2>My <span class="gradient">Journey.</span></h2>
+    </div>
+    <div class="timeline reveal">
+        <div class="timeline-item">
+            <span>WEB DEVELOPMENT</span>
+            <h3>Website Developer</h3>
+            <p>Pengalaman mengembangkan website katalog makanan dan
+            sistem pemesanan restoran, mulai dari struktur halaman,
+            desain antarmuka, hingga integrasi database.</p>
+        </div>
+        <div class="timeline-item">
+            <span>CONTINUOUS LEARNING</span>
+            <h3>Keep Learning & Growing</h3>
+            <p>Terus meningkatkan kemampuan programming, desain,
+            dan teknologi pengembangan web.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <div class="contact-box reveal">
+        <p class="eyebrow">05 / LET'S CONNECT</p>
+        <h2>Have a project<br>in <span class="gradient">mind?</span></h2>
+        <p>Mari berdiskusi dan menciptakan sesuatu yang menarik bersama.</p>
+        <div class="contact-links">
+            <a href="mailto:ardiansahnajib@gmail.com">✉ Email Me</a>
+            <a href="https://wa.me/6289680070593" target="_blank" rel="noopener">☏ WhatsApp</a>
+            <a href="https://github.com/Zangetsu205" target="_blank" rel="noopener">⌘ GitHub</a>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer>
+    <a class="logo" href="#home">NA<span>.</span></a>
+    <p>© 2026 Najib Ardiansah. All rights reserved.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

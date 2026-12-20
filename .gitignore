@@ -1,0 +1,5 @@
+
+# File backup portfolio
+*.backup
+*.backup*
+backup_*/
